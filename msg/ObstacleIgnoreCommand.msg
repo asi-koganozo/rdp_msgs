@@ -1,0 +1,1 @@
+float64 obstacle_ignore_distance    # [m]
